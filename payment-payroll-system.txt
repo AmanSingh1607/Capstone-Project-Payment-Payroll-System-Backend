@@ -1,0 +1,383 @@
+payment-payroll-system
+├── .classpath
+├── .factorypath
+├── .gitattributes
+├── .gitignore
+├── .gitignore.txt
+├── .mvn
+│   └── wrapper
+│       └── maven-wrapper.properties
+├── .project
+├── .settings
+│   ├── org.eclipse.core.resources.prefs
+│   ├── org.eclipse.jdt.apt.core.prefs
+│   ├── org.eclipse.jdt.core.prefs
+│   ├── org.eclipse.m2e.core.prefs
+│   └── org.springframework.ide.eclipse.prefs
+├── HELP.md
+├── mvnw
+├── mvnw.cmd
+├── pom.xml
+├── src
+│   ├── main
+│   │   ├── java
+│   │   │   └── com
+│   │   │       └── aurionpro
+│   │   │           └── app
+│   │   │               ├── config
+│   │   │               │   ├── BatchConfig.java
+│   │   │               │   ├── BatchConfigurer.java
+│   │   │               │   ├── CloudinaryConfig.java
+│   │   │               │   ├── OpenApiConfig.java
+│   │   │               │   └── SecurityConfig.java
+│   │   │               ├── controller
+│   │   │               │   ├── AuthController.java
+│   │   │               │   ├── BankAdminController.java
+│   │   │               │   ├── EmployeeController.java
+│   │   │               │   ├── OrganizationController.java
+│   │   │               │   ├── PaymentController.java
+│   │   │               │   ├── ReportController.java
+│   │   │               │   └── UserController.java
+│   │   │               ├── converter
+│   │   │               │   └── YearMonthDateConverter.java
+│   │   │               ├── DataSeeder.java
+│   │   │               ├── dto
+│   │   │               │   ├── BankAccountDto.java
+│   │   │               │   ├── ChangePasswordDto.java
+│   │   │               │   ├── ConcernCommentRequestDto.java
+│   │   │               │   ├── ConcernResponseDto.java
+│   │   │               │   ├── ConcernStatusUpdateRequestDto.java
+│   │   │               │   ├── DepositRequestDto.java
+│   │   │               │   ├── DepositResponseDto.java
+│   │   │               │   ├── DocumentDto.java
+│   │   │               │   ├── EligibleEmployeeDto.java
+│   │   │               │   ├── EmployeeBatchDto.java
+│   │   │               │   ├── EmployeeCreateRequestDto.java
+│   │   │               │   ├── EmployeeFinalizeRequestDto.java
+│   │   │               │   ├── EmployeeResponseDto.java
+│   │   │               │   ├── ErrorResponseDto.java
+│   │   │               │   ├── FinalApprovalRequestDto.java
+│   │   │               │   ├── LoginRequestDto.java
+│   │   │               │   ├── LoginResponseDto.java
+│   │   │               │   ├── OrganizationDto.java
+│   │   │               │   ├── OrganizationRegistrationRequestDto.java
+│   │   │               │   ├── PaymentHistoryDto.java
+│   │   │               │   ├── PaymentRequestDto.java
+│   │   │               │   ├── PaymentRequestItemDto.java
+│   │   │               │   ├── PaymentRequestResponseDto.java
+│   │   │               │   ├── PaySlipDetailDto.java
+│   │   │               │   ├── PaySlipSummaryDto.java
+│   │   │               │   ├── RegistrationRequestDto.java
+│   │   │               │   ├── RejectionRequestDto.java
+│   │   │               │   ├── SalaryDisbursementRequestDto.java
+│   │   │               │   ├── SalaryStructureDto.java
+│   │   │               │   ├── TransactionReportDto.java
+│   │   │               │   ├── VendorCreateRequestDto.java
+│   │   │               │   └── VendorResponseDto.java
+│   │   │               ├── entity
+│   │   │               │   ├── AuditLog.java
+│   │   │               │   ├── BankAccountDetails.java
+│   │   │               │   ├── common
+│   │   │               │   │   └── BaseEntity.java
+│   │   │               │   ├── Concern.java
+│   │   │               │   ├── ConcernResponse.java
+│   │   │               │   ├── DepositRequest.java
+│   │   │               │   ├── Document.java
+│   │   │               │   ├── Employee.java
+│   │   │               │   ├── enums
+│   │   │               │   │   ├── ActionType.java
+│   │   │               │   │   ├── ConcernStatus.java
+│   │   │               │   │   ├── EmployeeStatus.java
+│   │   │               │   │   ├── OrganizationStatus.java
+│   │   │               │   │   ├── PaymentType.java
+│   │   │               │   │   ├── RequestStatus.java
+│   │   │               │   │   ├── RoleType.java
+│   │   │               │   │   └── VendorStatus.java
+│   │   │               │   ├── Organization.java
+│   │   │               │   ├── PaymentRequest.java
+│   │   │               │   ├── PaymentRequestItem.java
+│   │   │               │   ├── PaySlip.java
+│   │   │               │   ├── SalaryStructure.java
+│   │   │               │   ├── user
+│   │   │               │   │   ├── Role.java
+│   │   │               │   │   └── User.java
+│   │   │               │   └── Vendor.java
+│   │   │               ├── exception
+│   │   │               │   ├── DuplicateResourceException.java
+│   │   │               │   ├── FileUploadException.java
+│   │   │               │   ├── GlobalExceptionHandler.java
+│   │   │               │   ├── InvalidStateException.java
+│   │   │               │   └── ResourceNotFoundException.java
+│   │   │               ├── listener
+│   │   │               │   └── BatchEmailNotificationListener.java
+│   │   │               ├── mapper
+│   │   │               │   ├── ConcernMapper.java
+│   │   │               │   ├── DepositRequestMapper.java
+│   │   │               │   ├── DocumentMapper.java
+│   │   │               │   ├── EmployeeMapper.java
+│   │   │               │   ├── OrganizationMapper.java
+│   │   │               │   ├── PaymentRequestMapper.java
+│   │   │               │   ├── PaySlipMapper.java
+│   │   │               │   └── VendorMapper.java
+│   │   │               ├── PaymentPayrollSystemApplication.java
+│   │   │               ├── repository
+│   │   │               │   ├── AuditLogRepository.java
+│   │   │               │   ├── BankAccountDetailsRepository.java
+│   │   │               │   ├── ConcernRepository.java
+│   │   │               │   ├── ConcernResponseRepository.java
+│   │   │               │   ├── DepositRequestRepository.java
+│   │   │               │   ├── DocumentRepository.java
+│   │   │               │   ├── EmployeeRepository.java
+│   │   │               │   ├── OrganizationRepository.java
+│   │   │               │   ├── PaymentRequestItemRepository.java
+│   │   │               │   ├── PaymentRequestRepository.java
+│   │   │               │   ├── PaySlipRepository.java
+│   │   │               │   ├── RoleRepository.java
+│   │   │               │   ├── SalaryStructureRepository.java
+│   │   │               │   ├── UserRepository.java
+│   │   │               │   └── VendorRepository.java
+│   │   │               ├── security
+│   │   │               │   ├── JwtAuthenticationFilter.java
+│   │   │               │   ├── JwtTokenProvider.java
+│   │   │               │   └── UserDetailsServiceImpl.java
+│   │   │               └── service
+│   │   │                   ├── AuditLogService.java
+│   │   │                   ├── AuthService.java
+│   │   │                   ├── BankAdminJobLauncherService.java
+│   │   │                   ├── BankAdminService.java
+│   │   │                   ├── ConcernService.java
+│   │   │                   ├── DepositService.java
+│   │   │                   ├── DocumentService.java
+│   │   │                   ├── EmailService.java
+│   │   │                   ├── EmployeeService.java
+│   │   │                   ├── ExcelExportService.java
+│   │   │                   ├── impl
+│   │   │                   │   ├── AuditLogServiceImpl.java
+│   │   │                   │   ├── AuthServiceImpl.java
+│   │   │                   │   ├── BankAdminJobLauncherServiceImpl.java
+│   │   │                   │   ├── BankAdminServiceImpl.java
+│   │   │                   │   ├── ConcernServiceImpl.java
+│   │   │                   │   ├── DepositServiceImpl.java
+│   │   │                   │   ├── DocumentServiceImpl.java
+│   │   │                   │   ├── EmailServiceImpl.java
+│   │   │                   │   ├── EmployeeServiceImpl.java
+│   │   │                   │   ├── ExcelExportServiceImpl.java
+│   │   │                   │   ├── OrganizationServiceImpl.java
+│   │   │                   │   ├── PaymentServiceImpl.java
+│   │   │                   │   ├── PayrollServiceImpl.java
+│   │   │                   │   ├── PdfExportServiceImpl.java
+│   │   │                   │   ├── ReportServiceImpl.java
+│   │   │                   │   ├── UserServiceImpl.java
+│   │   │                   │   └── VendorServiceImpl.java
+│   │   │                   ├── OrganizationService.java
+│   │   │                   ├── PaymentService.java
+│   │   │                   ├── PayrollService.java
+│   │   │                   ├── PdfExportService.java
+│   │   │                   ├── ReportService.java
+│   │   │                   ├── UserService.java
+│   │   │                   └── VendorService.java
+│   │   └── resources
+│   │       ├── application.properties
+│   │       ├── payroll-keystore.p12
+│   │       ├── static
+│   │       └── templates
+│   │           ├── payslip_template.html
+│   │           └── transaction_report_pdf.html
+│   └── test
+│       └── java
+│           └── com
+│               └── aurionpro
+│                   └── app
+│                       └── PaymentPayrollSystemApplicationTests.java
+└── target
+    ├── classes
+    │   ├── application.properties
+    │   ├── com
+    │   │   └── aurionpro
+    │   │       └── app
+    │   │           ├── config
+    │   │           │   ├── BatchConfig.class
+    │   │           │   ├── BatchConfigurer.class
+    │   │           │   ├── CloudinaryConfig.class
+    │   │           │   ├── OpenApiConfig.class
+    │   │           │   └── SecurityConfig.class
+    │   │           ├── controller
+    │   │           │   ├── AuthController.class
+    │   │           │   ├── BankAdminController.class
+    │   │           │   ├── EmployeeController.class
+    │   │           │   ├── OrganizationController.class
+    │   │           │   ├── PaymentController.class
+    │   │           │   ├── ReportController.class
+    │   │           │   └── UserController.class
+    │   │           ├── converter
+    │   │           │   └── YearMonthDateConverter.class
+    │   │           ├── DataSeeder.class
+    │   │           ├── dto
+    │   │           │   ├── BankAccountDto.class
+    │   │           │   ├── ChangePasswordDto.class
+    │   │           │   ├── ConcernCommentRequestDto.class
+    │   │           │   ├── ConcernResponseDto.class
+    │   │           │   ├── ConcernStatusUpdateRequestDto.class
+    │   │           │   ├── DepositRequestDto.class
+    │   │           │   ├── DepositResponseDto.class
+    │   │           │   ├── DocumentDto.class
+    │   │           │   ├── EligibleEmployeeDto.class
+    │   │           │   ├── EmployeeBatchDto.class
+    │   │           │   ├── EmployeeCreateRequestDto.class
+    │   │           │   ├── EmployeeFinalizeRequestDto.class
+    │   │           │   ├── EmployeeResponseDto.class
+    │   │           │   ├── ErrorResponseDto.class
+    │   │           │   ├── FinalApprovalRequestDto.class
+    │   │           │   ├── LoginRequestDto.class
+    │   │           │   ├── LoginResponseDto.class
+    │   │           │   ├── OrganizationDto.class
+    │   │           │   ├── OrganizationRegistrationRequestDto.class
+    │   │           │   ├── PaymentHistoryDto.class
+    │   │           │   ├── PaymentRequestDto.class
+    │   │           │   ├── PaymentRequestItemDto.class
+    │   │           │   ├── PaymentRequestResponseDto.class
+    │   │           │   ├── PaySlipDetailDto$PaySlipDetailDtoBuilder.class
+    │   │           │   ├── PaySlipDetailDto.class
+    │   │           │   ├── PaySlipSummaryDto.class
+    │   │           │   ├── RegistrationRequestDto.class
+    │   │           │   ├── RejectionRequestDto.class
+    │   │           │   ├── SalaryDisbursementRequestDto.class
+    │   │           │   ├── SalaryStructureDto.class
+    │   │           │   ├── TransactionReportDto.class
+    │   │           │   ├── VendorCreateRequestDto.class
+    │   │           │   └── VendorResponseDto.class
+    │   │           ├── entity
+    │   │           │   ├── AuditLog.class
+    │   │           │   ├── BankAccountDetails.class
+    │   │           │   ├── common
+    │   │           │   │   └── BaseEntity.class
+    │   │           │   ├── Concern.class
+    │   │           │   ├── ConcernResponse.class
+    │   │           │   ├── DepositRequest.class
+    │   │           │   ├── Document.class
+    │   │           │   ├── Employee.class
+    │   │           │   ├── enums
+    │   │           │   │   ├── ActionType.class
+    │   │           │   │   ├── ConcernStatus.class
+    │   │           │   │   ├── EmployeeStatus.class
+    │   │           │   │   ├── OrganizationStatus.class
+    │   │           │   │   ├── PaymentType.class
+    │   │           │   │   ├── RequestStatus.class
+    │   │           │   │   ├── RoleType.class
+    │   │           │   │   └── VendorStatus.class
+    │   │           │   ├── Organization.class
+    │   │           │   ├── PaymentRequest.class
+    │   │           │   ├── PaymentRequestItem.class
+    │   │           │   ├── PaySlip.class
+    │   │           │   ├── SalaryStructure.class
+    │   │           │   ├── user
+    │   │           │   │   ├── Role.class
+    │   │           │   │   └── User.class
+    │   │           │   └── Vendor.class
+    │   │           ├── exception
+    │   │           │   ├── DuplicateResourceException.class
+    │   │           │   ├── FileUploadException.class
+    │   │           │   ├── GlobalExceptionHandler.class
+    │   │           │   ├── InvalidStateException.class
+    │   │           │   └── ResourceNotFoundException.class
+    │   │           ├── listener
+    │   │           │   └── BatchEmailNotificationListener.class
+    │   │           ├── mapper
+    │   │           │   ├── ConcernMapper.class
+    │   │           │   ├── ConcernMapperImpl.class
+    │   │           │   ├── DepositRequestMapper.class
+    │   │           │   ├── DepositRequestMapperImpl.class
+    │   │           │   ├── DocumentMapper.class
+    │   │           │   ├── DocumentMapperImpl.class
+    │   │           │   ├── EmployeeMapper.class
+    │   │           │   ├── EmployeeMapperImpl.class
+    │   │           │   ├── OrganizationMapper.class
+    │   │           │   ├── OrganizationMapperImpl.class
+    │   │           │   ├── PaymentRequestMapper.class
+    │   │           │   ├── PaymentRequestMapperImpl.class
+    │   │           │   ├── PaySlipMapper.class
+    │   │           │   ├── PaySlipMapperImpl.class
+    │   │           │   ├── VendorMapper.class
+    │   │           │   └── VendorMapperImpl.class
+    │   │           ├── PaymentPayrollSystemApplication.class
+    │   │           ├── repository
+    │   │           │   ├── AuditLogRepository.class
+    │   │           │   ├── BankAccountDetailsRepository.class
+    │   │           │   ├── ConcernRepository.class
+    │   │           │   ├── ConcernResponseRepository.class
+    │   │           │   ├── DepositRequestRepository.class
+    │   │           │   ├── DocumentRepository.class
+    │   │           │   ├── EmployeeRepository.class
+    │   │           │   ├── OrganizationRepository.class
+    │   │           │   ├── PaymentRequestItemRepository.class
+    │   │           │   ├── PaymentRequestRepository.class
+    │   │           │   ├── PaySlipRepository.class
+    │   │           │   ├── RoleRepository.class
+    │   │           │   ├── SalaryStructureRepository.class
+    │   │           │   ├── UserRepository.class
+    │   │           │   └── VendorRepository.class
+    │   │           ├── security
+    │   │           │   ├── JwtAuthenticationFilter.class
+    │   │           │   ├── JwtTokenProvider.class
+    │   │           │   └── UserDetailsServiceImpl.class
+    │   │           └── service
+    │   │               ├── AuditLogService.class
+    │   │               ├── AuthService.class
+    │   │               ├── BankAdminJobLauncherService.class
+    │   │               ├── BankAdminService.class
+    │   │               ├── ConcernService.class
+    │   │               ├── DepositService.class
+    │   │               ├── DocumentService.class
+    │   │               ├── EmailService.class
+    │   │               ├── EmployeeService.class
+    │   │               ├── ExcelExportService.class
+    │   │               ├── impl
+    │   │               │   ├── AuditLogServiceImpl.class
+    │   │               │   ├── AuthServiceImpl.class
+    │   │               │   ├── BankAdminJobLauncherServiceImpl.class
+    │   │               │   ├── BankAdminServiceImpl.class
+    │   │               │   ├── ConcernServiceImpl.class
+    │   │               │   ├── DepositServiceImpl.class
+    │   │               │   ├── DocumentServiceImpl.class
+    │   │               │   ├── EmailServiceImpl.class
+    │   │               │   ├── EmployeeServiceImpl.class
+    │   │               │   ├── ExcelExportServiceImpl.class
+    │   │               │   ├── OrganizationServiceImpl.class
+    │   │               │   ├── PaymentServiceImpl.class
+    │   │               │   ├── PayrollServiceImpl.class
+    │   │               │   ├── PdfExportServiceImpl.class
+    │   │               │   ├── ReportServiceImpl.class
+    │   │               │   ├── UserServiceImpl.class
+    │   │               │   └── VendorServiceImpl.class
+    │   │               ├── OrganizationService.class
+    │   │               ├── PaymentService.class
+    │   │               ├── PayrollService.class
+    │   │               ├── PdfExportService.class
+    │   │               ├── ReportService.class
+    │   │               ├── UserService.class
+    │   │               └── VendorService.class
+    │   ├── payroll-keystore.p12
+    │   └── templates
+    │       ├── payslip_template.html
+    │       └── transaction_report_pdf.html
+    ├── generated-sources
+    │   └── annotations
+    │       └── com
+    │           └── aurionpro
+    │               └── app
+    │                   └── mapper
+    │                       ├── ConcernMapperImpl.java
+    │                       ├── DepositRequestMapperImpl.java
+    │                       ├── DocumentMapperImpl.java
+    │                       ├── EmployeeMapperImpl.java
+    │                       ├── OrganizationMapperImpl.java
+    │                       ├── PaymentRequestMapperImpl.java
+    │                       ├── PaySlipMapperImpl.java
+    │                       └── VendorMapperImpl.java
+    ├── generated-test-sources
+    │   └── test-annotations
+    └── test-classes
+        └── com
+            └── aurionpro
+                └── app
+                    └── PaymentPayrollSystemApplicationTests.class
